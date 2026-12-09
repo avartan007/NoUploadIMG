@@ -49,12 +49,12 @@ A plain-language inventory of what the product does. No implementation details.
 
 ## Across the whole app
 
-- Live preview before export
-- Multi-file batch processing with ZIP download
-- Drag-and-drop and paste support
-- Keyboard-accessible controls and visible focus states
-- `prefers-reduced-motion` support
-- Six themes: Original, Mono, Paper, Linen, Slate and Graphite
-- Theme choice persisted locally; applied before first paint
+- Live before/after comparison with GPU-composited 120Hz scrubbing and keyboard support
+- One-click **Copy image to clipboard** alongside single-file and multi-file ZIP downloads
+- Keyboard shortcuts (`⌘S` / `Ctrl+S` to save, `←` / `→` to step through the filmstrip, `Esc` to close dialogs)
+- Drag-and-drop and clipboard paste (`⌘V` / `Ctrl+V`) support
+- Dynamic per-tool page titles, skip-to-content navigation, and WCAG 2.2 AA contrast across all themes
+- `prefers-reduced-motion` and mobile safe-area inset support
+- Six themes: Original, Mono, Paper, Linen, Slate and Graphite (persisted locally before first paint)
 - Inline product film with clickable chapter timestamps
-- Offline operation — no network required after load
+- Offline-first PWA operation — works in airplane mode with zero network requests after load

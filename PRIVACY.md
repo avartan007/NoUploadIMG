@@ -19,12 +19,15 @@ At no point does the file leave your device.
 | Usually present elsewhere | Here |
 | --- | --- |
 | Upload endpoint | None |
+| AI / LLM cloud APIs or keys | None |
 | User accounts | None |
 | Database | None |
 | Analytics | None |
 | CDN / external fonts | None |
 | Tracking pixels | None |
 | Cookies | None |
+
+In addition, hosted deployments enforce a strict `Content-Security-Policy` with `connect-src 'none'`, `frame-ancestors 'none'`, and `object-src 'none'`, so the browser itself blocks outbound network calls at the platform level.
 
 ## The proof is visible
 
